@@ -1,3 +1,4 @@
+onboarding = false
 # herdr configuration
 # Symlinked to ~/.config/herdr/config.toml (stow-style file link)
 # Keybindings mirror ~/.config/tmux/tmux.conf where herdr has an equivalent.
