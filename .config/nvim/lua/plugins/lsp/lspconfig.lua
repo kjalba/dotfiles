@@ -272,4 +272,7 @@ vim.lsp.enable({
 	"marksman",
     "tinymist",
 	"pico8_ls",
+	"clangd",
+	"ty",
+	"ruff",
 })

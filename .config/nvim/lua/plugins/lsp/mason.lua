@@ -29,6 +29,9 @@ mason_lspconfig.setup({
         "emmet_language_server",
         "marksman",
         "pico8_ls",
+        "clangd",
+        "ty",
+        "ruff",
     },
 })
 
@@ -37,9 +40,6 @@ mason_tool_installer.setup({
         "biome",
         "prettier",
         "stylua",
-        "isort",
-        "pylint",
-        "clangd",
         "denols",
         "tinymist",
     },
