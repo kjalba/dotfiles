@@ -18,6 +18,7 @@ local ensure_installed = {
 	"prisma",
 	"markdown",
 	"markdown_inline",
+	"latex", -- math blocks in markdown, rendered by render-markdown.nvim
 	"svelte",
 	"graphql",
 	"bash",
